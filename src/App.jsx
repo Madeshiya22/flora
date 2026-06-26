@@ -1,5 +1,5 @@
 import React, { useRef } from "react";
-import Navbar from "./components/navbar.jsx";
+import Navbar from "./components/Navbar.jsx";
 import flower from "./assets/flower.png";
 import LocomotiveScroll from "locomotive-scroll";
 import { useGSAP } from "@gsap/react";
